@@ -1,5 +1,6 @@
 import { motion } from 'motion/react';
 import SEO from '../components/SEO';
+import DJWorkshop from '../components/DJWorkshop';
 
 export default function WhatWeOffer() {
   const services = [
@@ -48,7 +49,7 @@ export default function WhatWeOffer() {
     <div className="bg-brand-black">
       <SEO
         title="What We Offer | Wings AP | Alternative Provision Manchester"
-        description="Wings AP offers Trinity Arts Awards qualifications, one-to-one mentoring and music-based wellbeing sessions for young people in AP across Greater Manchester."
+        description="Wings AP offers Trinity Arts Awards qualifications, one-to-one mentoring, music-based wellbeing sessions and DJ workshops for young people in AP across Greater Manchester."
         canonical="/what-we-offer"
       />
 
@@ -77,7 +78,7 @@ export default function WhatWeOffer() {
               <span className="text-stroke">OFFER</span>
             </h1>
             <p className="max-w-xl mx-auto text-white/60 text-base md:text-lg leading-relaxed">
-              Three distinct services, all using music as a tool for engagement, achievement and
+              Four distinct services, all using music as a tool for engagement, achievement and
               transformation.
             </p>
           </motion.div>
@@ -135,6 +136,7 @@ export default function WhatWeOffer() {
                 </div>
               </motion.div>
             ))}
+            <DJWorkshop />
           </div>
         </div>
       </section>
