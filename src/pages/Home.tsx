@@ -60,7 +60,7 @@ export default function Home() {
     <div className="bg-brand-black">
       <SEO
         title="Wings AP | Alternative Provision Manchester | Music Enrichment & Mentoring"
-        description="Wings AP delivers Trinity Arts Awards, one-to-one mentoring and music-based wellbeing sessions for young people in AP across Greater Manchester. EHCP and school commissioned."
+        description="Wings AP delivers Trinity Arts Awards, one-to-one mentoring, music-based wellbeing sessions and DJ workshops for young people in AP across Greater Manchester. EHCP and school commissioned."
         canonical="/"
       />
 
@@ -93,8 +93,9 @@ export default function Home() {
               Provision that works.
             </p>
             <p className="max-w-2xl mx-auto text-white/60 text-sm md:text-base leading-relaxed mb-12">
-              Wings AP delivers accredited music courses, one-to-one mentoring and music-based
-              wellbeing sessions for young people in alternative provision across Greater Manchester.
+              Wings AP delivers accredited music courses, one-to-one mentoring, music-based
+              wellbeing sessions and DJ workshops for young people in alternative provision across
+              Greater Manchester.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link
