@@ -22,6 +22,11 @@ export default function Home() {
       image: '/studio4.webp',
       text: 'Sessions that draw on the wellbeing benefits of music-making to support self-expression, emotional regulation and confidence, delivered within a trauma-informed, relational approach.',
     },
+    {
+      title: 'DJ Workshops',
+      image: '/dj2.webp',
+      text: 'Young people learn to mix on two Pioneer CDJs and a professional DJ mixer. They start with music they love and work towards a short DJ set of their own.',
+    },
   ];
 
   const whoWeWorkWith = [
@@ -192,7 +197,7 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8">
             {services.map((service, idx) => (
               <motion.div
                 key={idx}
@@ -209,7 +214,7 @@ export default function Home() {
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                   />
                 </div>
-                <div className="p-10">
+                <div className="p-10 xl:p-8">
                   <span className="text-[10px] font-medium text-brand-orange uppercase tracking-[0.4em] mb-4 block">
                     0{idx + 1}
                   </span>

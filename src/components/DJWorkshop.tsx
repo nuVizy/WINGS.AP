@@ -255,8 +255,15 @@ export default function DJWorkshop() {
           </div>
         </div>
 
-        <div className="lg:order-1">
-          <BeatDemo />
+        <div className="relative group lg:order-1">
+          <div className="aspect-[4/3] rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
+            <img
+              src="/dj.webp"
+              alt="Hands mixing on Pioneer DJ decks and a mixer"
+              className="w-full h-full object-cover transition-all duration-700 group-hover:scale-105"
+            />
+          </div>
+          <div className="absolute -inset-4 border border-brand-orange/20 rounded-2xl -z-10 group-hover:inset-0 transition-all duration-500" />
         </div>
       </motion.div>
 
@@ -283,6 +290,9 @@ export default function DJWorkshop() {
             </li>
           ))}
         </ol>
+        <div className="mt-16 max-w-3xl">
+          <BeatDemo />
+        </div>
         <div className="mt-12">
           <Link
             to="/contact"
