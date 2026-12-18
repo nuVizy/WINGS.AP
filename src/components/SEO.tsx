@@ -9,7 +9,7 @@ interface SEOProps {
 }
 
 export default function SEO({ title, description, canonical, type = 'website', image }: SEOProps) {
-  const siteUrl = 'https://wingsap.netlify.app';
+  const siteUrl = 'https://wings-ap.com';
   const fullCanonical = canonical ? `${siteUrl}${canonical}` : siteUrl;
   const ogImage = image || `${siteUrl}/ogimage.png`;
 
@@ -36,7 +36,6 @@ export default function SEO({ title, description, canonical, type = 'website', i
           "@type": "Organization",
           "name": "WINGS",
           "url": siteUrl,
-          "logo": `${siteUrl}/logo.png`,
           "description": "WINGS is an alternative provision combining music, writing, and production with powerful personal experiences of hope and transformation.",
           "contactPoint": {
             "@type": "ContactPoint",
