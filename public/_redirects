@@ -1,1 +1,4 @@
+# Send the Netlify subdomain to the real domain so Google only indexes wings-ap.com
+https://wingsap.netlify.app/*  https://wings-ap.com/:splat  301!
+
 /*    /index.html   200
